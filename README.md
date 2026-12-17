@@ -197,7 +197,7 @@ sequenceDiagram
   par Despacho asíncrono (al menos una vez)
     B->>S1: PedidoConfirmado
     S1->>POS: POST /pos/comanda [timeout 30s]
-    POS-->>S1: OK;000123
+    POS-->>S1: OK - Comanda 000123
     S1->>P: registrarComanda("000123")
   and
     B->>S2: PedidoConfirmado
